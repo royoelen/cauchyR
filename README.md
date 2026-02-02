@@ -1,15 +1,17 @@
 cauchyR
 ======
 
-Minimal R package providing a Cauchy combination test implemented in C++ via Rcpp + Armadillo.
+Minimal R package providing a Cauchy combination test implemented in C++ via Rcpp + Armadillo + Boost.
 
-Based on SAIGE-QTL implementation
+This library is based on the SAIGE-QTL implementation, but relies only on the Boost C++ dependency and normal R build tools.
+
+The Cauchy combination test leverages aggregating multiple small effects using a Cauchy distribution. This supposes a simple but accurate estimation of a combined p-value: https://pmc.ncbi.nlm.nih.gov/articles/PMC7531765/
 
 Installation (devtools)
 -----
 
 ```r
-devtools:install_github('')
+devtools:install_github('https://github.com/royoelen/cauchyR')
 ```
 
 Usage
