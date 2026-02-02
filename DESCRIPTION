@@ -6,6 +6,7 @@ Authors@R: person('Your', 'Name', email='you@example.com', role=c('aut','cre'))
 Description: Minimal package demonstrating an R interface to C++ using Rcpp.
 License: MIT + file LICENSE
 LinkingTo: Rcpp, RcppArmadillo
+Suggests: testthat (>= 3.0.0)
 SystemRequirements: C++17, Boost
 Encoding: UTF-8
 RoxygenNote: 7.3.3
