@@ -1,0 +1,11 @@
+Package: cauchyR
+Type: Package
+Title: Cauchy Function Example with Rcpp
+Version: 0.1.0
+Authors@R: person('Your', 'Name', email='you@example.com', role=c('aut','cre'))
+Description: Minimal package demonstrating an R interface to C++ using Rcpp.
+License: MIT + file LICENSE
+LinkingTo: Rcpp, RcppArmadillo
+SystemRequirements: C++17, Boost
+Encoding: UTF-8
+RoxygenNote: 7.3.3

@@ -1,0 +1,50 @@
+.Rhistory
+.Rapp.history
+.RData
+.Ruserdata
+.Rproj.user/
+.Rproj
+.Rproj.user
+
+# macOS
+.DS_Store
+
+# Compiled objects and libraries
+/src/*.o
+/src/*.so
+/src/*.dll
+/src/*.dylib
+/src/*.a
+/src/*.lo
+/src/*.la
+/src/*.obj
+/src/*.exe
+*.o
+*.so
+*.dll
+*.dylib
+*.a
+*.lo
+*.la
+*.obj
+*.exe
+
+# R build/check artifacts
+.Rcheck/
+*/.Rcheck/
+*.tar.gz
+
+# RStudio and project files
+.Rproj.user/
+.Renviron
+.Rbuildignore
+
+# pkgbuild/devtools temporary files
+.Rproj.user
+inst/doc/*
+
+# logs
+*.log
+
+# coverage
+coverage/
